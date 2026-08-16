@@ -58,7 +58,6 @@ const SettingsNavigationContainer = ({ isInWelcomePage }: IProps) => {
 
     return (
         <NavigationContainer
-            independent = { true }
             ref = { settingsNavigationContainerRef }
             theme = { navigationContainerTheme as Theme }>
             <SettingsStack.Navigator

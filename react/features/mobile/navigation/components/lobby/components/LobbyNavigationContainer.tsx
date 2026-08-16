@@ -23,7 +23,6 @@ const LobbyNavigationContainer = () => {
 
     return (
         <NavigationContainer
-            independent = { true }
             ref = { lobbyNavigationContainerRef }
 
             // @ts-ignore

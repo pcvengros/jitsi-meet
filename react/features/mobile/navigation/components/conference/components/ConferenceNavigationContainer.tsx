@@ -117,7 +117,6 @@ const ConferenceNavigationContainer = () => {
 
     return (
         <NavigationContainer
-            independent = { true }
             ref = { conferenceNavigationRef }
             theme = { navigationContainerTheme as Theme }>
             <ConferenceStack.Navigator

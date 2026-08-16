@@ -59,7 +59,6 @@ const RootNavigationContainer = ({ dispatch, isWelcomePageAvailable }: IProps) =
 
     return (
         <NavigationContainer
-            independent = { true }
             onReady = { onReady }
             ref = { rootNavigationRef }
             theme = { navigationContainerTheme as Theme }>
